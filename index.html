@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蓝精灵的网址导航</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 置顶头部：LOGO + 搜索框 -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo">蓝精灵的网址导航</div>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="搜索网址/关键词...">
+                <button id="search-btn">搜索</button>
+            </div>
+            <div class="edit-btn-container">
+                <button id="edit-btn">编辑导航</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 密码验证弹窗 -->
+    <div id="password-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>请输入编辑密码</h3>
+            <input type="password" id="password-input" placeholder="初始密码：123.321">
+            <div class="modal-btns">
+                <button id="confirm-pwd">确认</button>
+                <button id="cancel-pwd">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 编辑区域 -->
+    <div id="edit-area" class="edit-area hidden">
+        <textarea id="edit-content" placeholder="格式参考：
+# 新闻资讯
+[凤凰网](https://www.ifeng.com/)
+[环球网](https://www.huanqiu.com/)
+
+# 财经
+[东方财富网](https://www.eastmoney.com/)"></textarea>
+        <button id="save-edit">保存并退出编辑</button>
+    </div>
+
+    <!-- 导航内容展示区 -->
+    <main class="nav-container">
+        <div id="nav-content"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

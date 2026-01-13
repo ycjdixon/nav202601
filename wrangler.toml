@@ -1,0 +1,18 @@
+name = "blue-smurf-nav"
+main = "script.js"
+compatibility_date = "2026-01-13"
+
+# 配置 KV 命名空间
+[[kv_namespaces]]
+binding = "NAV_KV"
+id = "YOUR_KV_NAMESPACE_ID" # 替换为你的 Cloudflare KV 命名空间 ID
+preview_id = "886faf648c244a0abd4d131ebee15664" # 预览 ID（可选，和上面一致即可）
+
+# 配置静态资产
+[site]
+bucket = "./" # 静态文件目录
+entry-point = "workers-site"
+
+# Cloudflare 账号配置（也可通过 wrangler login 自动配置）
+# account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+# zone_id = "YOUR_CLOUDFLARE_ZONE_ID"
